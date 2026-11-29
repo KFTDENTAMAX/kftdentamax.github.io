@@ -30,8 +30,14 @@ header{display:flex;align-items:center;gap:18px;padding:14px 20px;background:#ff
 .buy{display:block;margin-top:9px;background:#25D366;color:#fff;text-decoration:none;padding:11px;border-radius:22px;font-weight:bold}
 .footer{background:#0f2040;color:#fff;text-align:center;padding:20px;margin-top:16px;font-size:13px;line-height:1.8}
 .float-side{position:fixed;right:14px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:12px;z-index:999}.float-side a{width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;text-decoration:none;color:#fff;box-shadow:0 4px 12px #888}.wa{background:#25D366}.msg{background:#0084FF}.call{background:#0a7a42}
-@media(max-width:768px){.main{flex-direction:column}.sidebar{width:100%}.sidebar.open{width:100%}.sub{left:0;top:100%;width:100%}.products,.feat-grid{grid-template-columns:repeat(2,1fr)}header{flex-wrap:wrap}.search{order:3;width:100%}}
-
+.float-side{position:fixed;right:14px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:12px;z-index:999}
+.float-side a{width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;text-decoration:none;color:#fff;box-shadow:0 4px 12px #888}
+.wa{background:#25D366;animation:jumpUp 1.2s ease-in-out infinite}
+.msg{background:#0084FF;animation:shakeSide 1.4s ease-in-out infinite}
+.call{background:#0a7a42;animation:pulseRing 1.6s ease-in-out infinite}
+@keyframes jumpUp{0%,100%{transform:translateY(0) scale(1)}30%{transform:translateY(-14px) scale(1.1)}50%{transform:translateY(0) scale(1)}70%{transform:translateY(-8px) scale(1.05)}}
+@keyframes shakeSide{0%,100%{transform:translateX(0) rotate(0deg)}25%{transform:translateX(-6px) rotate(-10deg)}50%{transform:translateX(6px) rotate(10deg)}75%{transform:translateX(-4px) rotate(-6deg)}}
+@keyframes pulseRing{0%{transform:scale(1) rotate(0deg);box-shadow:0 0 0 0 rgba(10,122,66,.5)}50%{transform:scale(1.15) rotate(12deg);box-shadow:0 0 0 12px rgba(10,122,66,0)}100%{transform:scale(1) rotate(0deg);box-shadow:0 0 0 0 rgba(10,122,66,0)}}
 /* ===== LIVE MOVE ANIMATION - SOB CHOBI NORBE ===== */
 @keyframes floatUpDown{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-10px) scale(1.05)}}
 @keyframes zoomSlow{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
